@@ -1,0 +1,42 @@
+{
+  "project": "ForenRecover",
+  "migration": "001_authentication",
+  "generated_at": "2026-12-29T07:25:22.119082+00:00",
+  "status": "PASSED",
+  "original_records_preserved": true,
+  "original_schema_preserved": true,
+  "original_table_fingerprints": {
+    "cases": {
+      "count": 3,
+      "sha256": "1d1550499f9cbf48fd7d6bf6db2e9af258ec12d4951160fa7cdf5ba712f7e502"
+    },
+    "evidence": {
+      "count": 100,
+      "sha256": "c25d12c7619b64c5be3649389f0707a7fa883600e0dcc28264b94bd572d6c9bc"
+    },
+    "custody_records": {
+      "count": 400,
+      "sha256": "79e776f9e63e87fad300e0aa697ac76079f43809947d6eb6d9bfc3b124801030"
+    },
+    "timeline_events": {
+      "count": 100,
+      "sha256": "b04886a6407e719719466ac26330532e894bc6c1b96eef836e25f46d8ca9efa9"
+    },
+    "recovery_drills": {
+      "count": 3,
+      "sha256": "8c98df1e28573baf91c2ab4d122fc2632876d011eeb18f6b016bef4a2872262f"
+    }
+  },
+  "evidence_files_verified": 100,
+  "security_tables_created": [
+    "auth_login_attempts",
+    "auth_sessions",
+    "auth_users",
+    "schema_migrations",
+    "security_audit_logs"
+  ],
+  "default_accounts_created": 0,
+  "default_sessions_created": 0,
+  "database_integrity": "ok",
+  "foreign_key_violations": 0
+}

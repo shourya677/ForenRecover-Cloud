@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic-settings
+python-multipart
+pytest
+httpx
+cryptography
+httpx2
+pycdlib
+argon2-cffi

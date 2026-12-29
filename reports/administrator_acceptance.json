@@ -1,0 +1,215 @@
+{
+  "project": "ForenRecover",
+  "phase": "13.8",
+  "milestone": "Administrator provisioning and management",
+  "generated_at": "2026-12-29T13:06:59.262884+00:00",
+  "status": "PASSED",
+  "reported_test_results": {
+    "backend_total": 572,
+    "administrator_provisioning": 19,
+    "user_management_service": 24,
+    "user_management_api": 26,
+    "source": "Operator-reported pytest results"
+  },
+  "openapi_paths": 26,
+  "user_management_operations": 4,
+  "database_counts": {
+    "cases": 3,
+    "evidence": 100,
+    "custody_records": 400,
+    "timeline_events": 100,
+    "recovery_drills": 3,
+    "auth_users": 1,
+    "auth_sessions": 0,
+    "auth_login_attempts": 0,
+    "security_audit_logs": 1
+  },
+  "evidence_verified": 100,
+  "original_forensic_records_preserved": 606,
+  "original_sources_unchanged": 49,
+  "original_sources_modified": [
+    "backend/app/main.py"
+  ],
+  "live_administrator_provisioned": true,
+  "live_login_verified": false,
+  "checks_passed": 42,
+  "checks": [
+    {
+      "name": "backend/app/services/admin_service.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/app/services/user_management_service.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/app/models/user_schemas.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/app/api/users.py",
+      "status": "PASS"
+    },
+    {
+      "name": "scripts/provision_admin.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/tests/test_admin_service.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/tests/test_user_management_service.py",
+      "status": "PASS"
+    },
+    {
+      "name": "backend/tests/test_user_management_api.py",
+      "status": "PASS"
+    },
+    {
+      "name": "26 OpenAPI paths",
+      "status": "PASS"
+    },
+    {
+      "name": "GET /api/users",
+      "status": "PASS"
+    },
+    {
+      "name": "POST /api/users",
+      "status": "PASS"
+    },
+    {
+      "name": "PATCH /api/users/{user_id}/role",
+      "status": "PASS"
+    },
+    {
+      "name": "PATCH /api/users/{user_id}/status",
+      "status": "PASS"
+    },
+    {
+      "name": "ADMIN user management permission",
+      "status": "PASS"
+    },
+    {
+      "name": "ANALYST user management denied",
+      "status": "PASS"
+    },
+    {
+      "name": "VIEWER user management denied",
+      "status": "PASS"
+    },
+    {
+      "name": "cases: 3",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence: 100",
+      "status": "PASS"
+    },
+    {
+      "name": "custody_records: 400",
+      "status": "PASS"
+    },
+    {
+      "name": "timeline_events: 100",
+      "status": "PASS"
+    },
+    {
+      "name": "recovery_drills: 3",
+      "status": "PASS"
+    },
+    {
+      "name": "auth_users: 1",
+      "status": "PASS"
+    },
+    {
+      "name": "auth_sessions: 0",
+      "status": "PASS"
+    },
+    {
+      "name": "auth_login_attempts: 0",
+      "status": "PASS"
+    },
+    {
+      "name": "security_audit_logs: 1",
+      "status": "PASS"
+    },
+    {
+      "name": "Active administrator account",
+      "status": "PASS"
+    },
+    {
+      "name": "Argon2id password storage",
+      "status": "PASS"
+    },
+    {
+      "name": "Current password hashing parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "Initial administrator audit event",
+      "status": "PASS"
+    },
+    {
+      "name": "Provisioning audit metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "cases fingerprint preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence fingerprint preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "custody_records fingerprint preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "timeline_events fingerprint preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "recovery_drills fingerprint preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "100 evidence hashes and sizes verified",
+      "status": "PASS"
+    },
+    {
+      "name": "No unexpected evidence vault entries",
+      "status": "PASS"
+    },
+    {
+      "name": "SQLite integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "Foreign-key integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "Only expected original source modified",
+      "status": "PASS"
+    },
+    {
+      "name": "49 original source files unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous security audit report preserved",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Live administrator login verification is pending.",
+    "Password reset and recovery are not implemented.",
+    "Account deletion is intentionally unsupported.",
+    "Management audit source IP attribution is unavailable.",
+    "Acting administrator role and status are revalidated transactionally, but session tokens are not.",
+    "Concurrency tests cover competing operations, not sustained production workloads.",
+    "Application is intended for a local research laboratory."
+  ]
+}

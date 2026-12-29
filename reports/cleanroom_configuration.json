@@ -1,0 +1,22 @@
+﻿{
+    "verified_at":  "2026-12-28T14:48:33.2725819Z",
+    "vm_name":  "ForenRecover-CleanRoom",
+    "source_vm":  "ubuntu",
+    "clone_type":  "independent_full_clone",
+    "destination":  "D:\\ForenRecover-VMs",
+    "memory_mb":  4096,
+    "virtual_cpus":  2,
+    "network_disabled":  true,
+    "clipboard_disabled":  true,
+    "drag_and_drop_disabled":  true,
+    "usb_disabled":  true,
+    "remote_display_disabled":  true,
+    "shared_folders_detected":  false,
+    "original_vm_unchanged":  true,
+    "original_disk_sha256_before":  "5972B567E06D4CB030033EEE2875420A7720B5B9F11DCA8234B9DB7BA95340B4",
+    "original_disk_sha256_after":  "5972B567E06D4CB030033EEE2875420A7720B5B9F11DCA8234B9DB7BA95340B4",
+    "vm_boot_verified":  false,
+    "guest_isolation_verified":  false,
+    "recovery_drills_completed":  0,
+    "status":  "HOST_CONFIGURATION_VERIFIED"
+}

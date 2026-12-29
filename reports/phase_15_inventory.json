@@ -1,0 +1,211 @@
+{
+  "project": "ForenRecover",
+  "version": "1.0.0",
+  "phase": 15,
+  "step": "15.1",
+  "status": "PASSED",
+  "generated_at": "2026-12-29T18:13:30.375696+00:00",
+  "phase_14_report_sha256": "677721b8ce10e48924c01fe7bb056b561a0e2e3f958eb7e760265add21187b66",
+  "git": {
+    "branch": "master",
+    "remote_names": [],
+    "existing_commit": false,
+    "candidate_count": 136,
+    "candidate_size_bytes": 718812,
+    "protected_runtime_candidates": [],
+    "large_files": [],
+    "missing_candidates": []
+  },
+  "documentation": [],
+  "scripts": [
+    {
+      "path": "scripts/generate_synthetic_cases.py",
+      "functions": [
+        "generate"
+      ],
+      "main_guard": true
+    },
+    {
+      "path": "scripts/provision_admin.py",
+      "functions": [
+        "main"
+      ],
+      "main_guard": true
+    }
+  ],
+  "entry_points": [
+    {
+      "path": "backend/app/main.py",
+      "exists": true
+    },
+    {
+      "path": "scripts/generate_synthetic_cases.py",
+      "exists": true
+    },
+    {
+      "path": "scripts/provision_admin.py",
+      "exists": true
+    },
+    {
+      "path": "recovery/orchestration/engine.py",
+      "exists": true
+    },
+    {
+      "path": "recovery/orchestration/guest_recovery.py",
+      "exists": true
+    },
+    {
+      "path": "requirements.in",
+      "exists": true
+    },
+    {
+      "path": "requirements.txt",
+      "exists": true
+    },
+    {
+      "path": "frontend/package.json",
+      "exists": true
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "exists": true
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "exists": true
+    },
+    {
+      "path": ".gitignore",
+      "exists": true
+    }
+  ],
+  "frontend_npm_scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "experimental_reports": [
+    {
+      "path": "reports/administrator_acceptance.json",
+      "size_bytes": 5169,
+      "sha256": "70cc2e885d4c276717c1dce4a6ee9b6150671fdb10b2826bda04cf40ec155a86",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/authentication_schema_migration.json",
+      "size_bytes": 1267,
+      "sha256": "ecc96cd53a581fb96b806e29e6053f8dd3efc3dbbf6e4bcec8374c6671e2eaf3",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/cleanroom_configuration.json",
+      "size_bytes": 890,
+      "sha256": "685553ef667be6c85a3d8ff2e4ec28cd742fd3652410130a1acb4adca1609c41",
+      "status": "HOST_CONFIGURATION_VERIFIED"
+    },
+    {
+      "path": "reports/formal_recovery_report.json",
+      "size_bytes": 5038,
+      "sha256": "b82134b43e9b47bd33b64b1c638c9dfdeee48cd224a55b75b8b7c5a0fbbed86d",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "path": "reports/multi_role_rbac_acceptance.json",
+      "size_bytes": 9409,
+      "sha256": "4f29014fba1a5d9c9d0be9cae4a369f24d56d2b4d68b80a739e7b3ad8b350cc8",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/phase_13_security_acceptance.json",
+      "size_bytes": 4138,
+      "sha256": "64ff06a2ad862c843f6c4316d11aab6d1d354e742074d8110907ff9f23acf7cd",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/phase_14_api_acceptance.json",
+      "size_bytes": 3939,
+      "sha256": "884012e96fecb9b5cbb0fca9cbf1695fbd7cb82bbdc9e7d16b9707a083d815d4",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/phase_14_final_integrity.json",
+      "size_bytes": 4535,
+      "sha256": "06978493342d9c0a3612ed2dad567f5f349f774124d90f5ae17c9795075a16e6",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/phase_14_preflight.json",
+      "size_bytes": 3353,
+      "sha256": "c6105c3af55472a34b761c52bfd1940337edd7214a05c4b73b60192251f191ba",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/phase_14_system_acceptance.json",
+      "size_bytes": 8776,
+      "sha256": "677721b8ce10e48924c01fe7bb056b561a0e2e3f958eb7e760265add21187b66",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/production_frontend_automated.json",
+      "size_bytes": 5155,
+      "sha256": "d92a8bdac30cd78fa1b481e87c77eb0fc617f6185034feaf8ea829f479b38b11",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/rbac_acceptance_report.json",
+      "size_bytes": 2724,
+      "sha256": "1849b85310a082c681ecc3d18d79c6b99b2db3b3bafdbeb2f15b5b560261243f",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/recovery_acceptance_report.json",
+      "size_bytes": 2909,
+      "sha256": "d727629f580e43e3cef3c3d7ab98f778ba791f4044bd01ed41567b530ed1eec3",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/security_audit_acceptance.json",
+      "size_bytes": 2968,
+      "sha256": "4d04ba51baa5773ba96215d20ea8bc7ee79379ef82fc9b44608bf421f3a1bb72",
+      "status": "PASSED"
+    },
+    {
+      "path": "reports/synthetic_dataset_report.json",
+      "size_bytes": 35776,
+      "sha256": "b5235e7863d98aa8f9f7259021e646be2b18478db469cdb14617bc5b493c114c",
+      "status": "NOT_SPECIFIED"
+    }
+  ],
+  "checks_passed": 22,
+  "checks": [
+    "Phase 14 acceptance report verified",
+    "Final acceptance SHA-256 matches",
+    "Correct ForenRecover Git repository",
+    "backend/app/api",
+    "backend/app/core",
+    "backend/app/models",
+    "backend/app/services",
+    "backend/tests",
+    "forensics/acquisition",
+    "forensics/timeline",
+    "forensics/custody",
+    "recovery/backup",
+    "recovery/validation",
+    "recovery/simulation",
+    "recovery/orchestration",
+    "frontend/src",
+    "docs",
+    "scripts",
+    "reports",
+    "Protected runtime directories excluded",
+    "Python script inventory completed",
+    "Existing JSON reports parsed"
+  ],
+  "limitations": [
+    "Inventory is not a complete secret scan.",
+    "Executable entry points require further inspection.",
+    "Git publication has not been performed.",
+    "Existing reports may require privacy review."
+  ]
+}

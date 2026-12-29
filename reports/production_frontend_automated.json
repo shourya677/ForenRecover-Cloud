@@ -1,0 +1,135 @@
+{
+  "project": "ForenRecover",
+  "version": "1.0.0",
+  "step": "14.3.2",
+  "status": "PASSED",
+  "generated_at": "2026-12-29T17:49:06.327579+00:00",
+  "preview_port": 4174,
+  "backend_port": 8001,
+  "checks_passed": 36,
+  "checks": [
+    "Production HTML matches compiled index.html",
+    "Development entry points absent",
+    "Compiled asset: assets/AcceptanceReports-B8PvJ_-a.js",
+    "Compiled asset: assets/activity-D7e_zfSc.js",
+    "Compiled asset: assets/CaseManagement-BRv_XR88.js",
+    "Compiled asset: assets/ChainOfCustody-CtB5tcsj.js",
+    "Compiled asset: assets/EvidenceVault-D5vzHJYs.js",
+    "Compiled asset: assets/ForensicTimeline-CAz7n-J_.js",
+    "Compiled asset: assets/index-95F6ohK-.css",
+    "Compiled asset: assets/index-D_gM_qWt.js",
+    "Compiled asset: assets/InvestigationSelector-CyNbMSTE.js",
+    "Compiled asset: assets/Overview-BImueyFX.js",
+    "Compiled asset: assets/RecoveryCenter-BM2Ogo5l.js",
+    "Compiled asset: assets/search-OQNSPcUM.js",
+    "Compiled asset: assets/SecurityAudit-CfCaJvr0.js",
+    "Compiled asset: assets/useApiData-0UdAu094.js",
+    "Compiled asset: assets/UserManagement-DcHil97I.js",
+    "Production preview backend proxy healthy",
+    "Anonymous access denied: /api/dashboard",
+    "Anonymous access denied: /api/cases",
+    "Anonymous access denied: /api/users",
+    "Anonymous access denied: /api/security/audit",
+    "Authentication through production preview",
+    "Administrator identity verified",
+    "Production dashboard cases: 3",
+    "Production dashboard evidence: 100",
+    "Production dashboard custody_records: 400",
+    "Production dashboard timeline_events: 100",
+    "Production dashboard recovery_drills: 3",
+    "Production API accessible: /api/cases",
+    "Production API accessible: /api/recovery/drills",
+    "Production API accessible: /api/recovery/statistics",
+    "Production API accessible: /api/reports/acceptance",
+    "Production API accessible: /api/users",
+    "Production API accessible: /api/security/audit",
+    "Production validation session logged out"
+  ],
+  "compiled_assets_verified": 15,
+  "compiled_assets": [
+    {
+      "file": "assets/AcceptanceReports-B8PvJ_-a.js",
+      "size_bytes": 5674,
+      "sha256": "c56b96a4354db15a8d9ef384b9ed642c214e84a1088e676f48b3790f5af1c814"
+    },
+    {
+      "file": "assets/activity-D7e_zfSc.js",
+      "size_bytes": 263,
+      "sha256": "8d317fcbf0a12b46fd1e45bad6ea59834938d803ba90a480551083b49b88286f"
+    },
+    {
+      "file": "assets/CaseManagement-BRv_XR88.js",
+      "size_bytes": 6513,
+      "sha256": "b56ad7c37e235fcf0d2f0101dbd113209f45a153a555fc6e86bd2d28a0572b87"
+    },
+    {
+      "file": "assets/ChainOfCustody-CtB5tcsj.js",
+      "size_bytes": 5093,
+      "sha256": "611c39c49b0efe409d05d440a0ca91e5519cfdf15e62452e339fd6d31d4cff34"
+    },
+    {
+      "file": "assets/EvidenceVault-D5vzHJYs.js",
+      "size_bytes": 7759,
+      "sha256": "28fb88e29a470acdc5660331cb72987849446025e3652cf22040d1b7e3a71070"
+    },
+    {
+      "file": "assets/ForensicTimeline-CAz7n-J_.js",
+      "size_bytes": 7761,
+      "sha256": "b2565cd31d3de9aa6821c4532b1d64ce914f5de73c376f502832dc5c80854e2c"
+    },
+    {
+      "file": "assets/index-95F6ohK-.css",
+      "size_bytes": 17397,
+      "sha256": "c967c08f3eef2a28a4ec815561725a1857da4caa412c85d5943823693c65ff1d"
+    },
+    {
+      "file": "assets/index-D_gM_qWt.js",
+      "size_bytes": 248293,
+      "sha256": "d10cf9787927342e3e6dfa6dc3fde96fd615198242a858ca7f6d53b8de55997f"
+    },
+    {
+      "file": "assets/InvestigationSelector-CyNbMSTE.js",
+      "size_bytes": 924,
+      "sha256": "edeab36dc709c9c08d3636179627d44c0e42bb017605ee0e5cf66e64383d281c"
+    },
+    {
+      "file": "assets/Overview-BImueyFX.js",
+      "size_bytes": 441133,
+      "sha256": "1b44c09ad67fa5554b8c79d0007577da181f2cc5b841f1203593c323ea4fc81e"
+    },
+    {
+      "file": "assets/RecoveryCenter-BM2Ogo5l.js",
+      "size_bytes": 8336,
+      "sha256": "01ea1686704f9903824fbd60238c2351a412d93eb74e138ad3f4898a68076766"
+    },
+    {
+      "file": "assets/search-OQNSPcUM.js",
+      "size_bytes": 203,
+      "sha256": "de3c42664916fb7fadd34d7008714279cbbc05e7e193766cbbbebbe19cfd8b87"
+    },
+    {
+      "file": "assets/SecurityAudit-CfCaJvr0.js",
+      "size_bytes": 4393,
+      "sha256": "4b77b5c8192a718f1a7cfa797fcc4d0c2757f03023e0781975ecdbe49bbba230"
+    },
+    {
+      "file": "assets/useApiData-0UdAu094.js",
+      "size_bytes": 650,
+      "sha256": "f14a21b425dcf94c76f8ac0ccb268c9a8df65addb3ca596198844409821c2e53"
+    },
+    {
+      "file": "assets/UserManagement-DcHil97I.js",
+      "size_bytes": 5653,
+      "sha256": "43006c42662334f083556934bd7d3a9dc8acb61484a38b4cffb5308a67381853"
+    }
+  ],
+  "production_authentication": true,
+  "production_proxy": true,
+  "validation_session_logged_out": true,
+  "browser_validation_pending": true,
+  "limitations": [
+    "Vite preview is a local production-build test server.",
+    "This is not a production deployment.",
+    "Browser rendering requires separate manual validation."
+  ]
+}

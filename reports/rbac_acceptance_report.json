@@ -1,0 +1,80 @@
+{
+  "project": "ForenRecover",
+  "milestone": "13.6 - RBAC integration",
+  "generated_at": "2026-12-29T11:26:51.838807+00:00",
+  "status": "PASSED",
+  "backend_tests": {
+    "reported_passed": 443,
+    "reported_failed": 0,
+    "measurement_source": "Operator-reported pytest results"
+  },
+  "rbac_integration_tests": 16,
+  "protected_api_operations": 18,
+  "roles": [
+    "ADMIN",
+    "ANALYST",
+    "VIEWER"
+  ],
+  "database_counts": {
+    "cases": 3,
+    "evidence": 100,
+    "custody_records": 400,
+    "timeline_events": 100,
+    "recovery_drills": 3,
+    "auth_users": 0,
+    "auth_sessions": 0,
+    "auth_login_attempts": 0,
+    "security_audit_logs": 0
+  },
+  "evidence_verified": 100,
+  "authorized_source_changes": [
+    "backend/app/api/cases.py",
+    "backend/app/api/dashboard.py",
+    "backend/app/api/evidence.py",
+    "backend/app/api/investigation.py",
+    "backend/app/api/recovery.py",
+    "backend/tests/test_api_cases.py",
+    "backend/tests/test_api_evidence.py",
+    "backend/tests/test_api_integration.py",
+    "backend/tests/test_api_investigation.py",
+    "backend/tests/test_api_reporting.py",
+    "backend/tests/test_api_security.py"
+  ],
+  "unchanged_original_sources": 32,
+  "new_test_files": [
+    "backend/tests/auth_helpers.py",
+    "backend/tests/test_rbac_integration.py"
+  ],
+  "checks_passed": 22,
+  "checks": [
+    "11 authorized source changes",
+    "32 original source files unchanged",
+    "New test file: backend/tests/auth_helpers.py",
+    "New test file: backend/tests/test_rbac_integration.py",
+    "SQLite database integrity",
+    "Foreign key integrity",
+    "cases: 3 records preserved",
+    "evidence: 100 records preserved",
+    "custody_records: 400 records preserved",
+    "timeline_events: 100 records preserved",
+    "recovery_drills: 3 records preserved",
+    "auth_users: 0 records preserved",
+    "auth_sessions: 0 records preserved",
+    "auth_login_attempts: 0 records preserved",
+    "security_audit_logs: 0 records preserved",
+    "100/100 evidence hashes verified",
+    "100/100 evidence sizes verified",
+    "No unexpected evidence files",
+    "auth_users: no test records leaked",
+    "auth_sessions: no test records leaked",
+    "auth_login_attempts: no test records leaked",
+    "security_audit_logs: no test records leaked"
+  ],
+  "limitations": [
+    "Application-wide role permissions, not per-case authorization.",
+    "Local laboratory HTTP deployment; production HTTPS required.",
+    "Security audit logging and administrator management remain pending.",
+    "Backend test totals supplied by the operator.",
+    "Frontend authentication integration remains pending."
+  ]
+}

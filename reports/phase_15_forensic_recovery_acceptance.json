@@ -1,0 +1,174 @@
+{
+  "project": "ForenRecover",
+  "version": "1.0.0",
+  "phase": 15,
+  "steps": [
+    "15.5",
+    "15.6"
+  ],
+  "status": "PASSED",
+  "generated_at": "2026-12-29T18:29:12.248280+00:00",
+  "synthetic_only": true,
+  "forensic_documents": 4,
+  "recovery_documents": 3,
+  "total_documents": 7,
+  "documents": [
+    {
+      "path": "docs/case_reports/CASE_001_RANSOMWARE.md",
+      "size_bytes": 9125,
+      "sha256": "2ecdc6d48e8d5c784f087d14bfcfd6f405a23e9de94323a54a4ed47c16b5004c",
+      "lines": 190
+    },
+    {
+      "path": "docs/case_reports/CASE_002_UNAUTHORIZED_ACCESS.md",
+      "size_bytes": 7446,
+      "sha256": "091907419bc8d28a2d32e2a0d6a64bb8766a0fcfb9d7565a0464e7dba732554f",
+      "lines": 169
+    },
+    {
+      "path": "docs/case_reports/CASE_003_SUSPICIOUS_DATA_ACCESS.md",
+      "size_bytes": 7535,
+      "sha256": "793c72ffc72418d960feeae8db091018f7dc9636c1e91a49eed690b8423c2576",
+      "lines": 169
+    },
+    {
+      "path": "docs/case_reports/FORENSIC_SUMMARY.md",
+      "size_bytes": 1402,
+      "sha256": "39f812966ae6a45c33f7a6e052174fab704fb4c3811419ecdaaa464c4ad1bd17",
+      "lines": 49
+    },
+    {
+      "path": "docs/recovery_reports/RECOVERY_EXPERIMENTS.md",
+      "size_bytes": 2103,
+      "sha256": "bc7f2f345087321dc83860e6aa74486de0f20ff826469b12a86c2638b8c0d0eb",
+      "lines": 69
+    },
+    {
+      "path": "docs/recovery_reports/RECOVERY_METRICS.md",
+      "size_bytes": 1756,
+      "sha256": "2b603b5b5847b4968f47d5e60a17b315d86494be8ddb7e0017e750f29c000c97",
+      "lines": 62
+    },
+    {
+      "path": "docs/recovery_reports/CLEAN_ROOM_VALIDATION.md",
+      "size_bytes": 2381,
+      "sha256": "d4883a45ba9d0a33162504e3a73fd78327e72e777012f7605a0d338f2f845ef2",
+      "lines": 85
+    }
+  ],
+  "case_results": [
+    {
+      "case_id": "CASE-2420684d898c4a3ebea8d482f56a9812",
+      "title": "Synthetic Ransomware Incident",
+      "evidence": 40,
+      "custody_records": 160,
+      "timeline_events": 40,
+      "temporal_associations": 39,
+      "recovery_drill": "DRILL-001",
+      "recovered_files": 40
+    },
+    {
+      "case_id": "CASE-b2abe9106cee4d68879ba983683eafea",
+      "title": "Unauthorized Access Investigation",
+      "evidence": 30,
+      "custody_records": 120,
+      "timeline_events": 30,
+      "temporal_associations": 29,
+      "recovery_drill": "DRILL-002",
+      "recovered_files": 30
+    },
+    {
+      "case_id": "CASE-fa588ce303264cc6840370052059ca8f",
+      "title": "Suspicious Data Access Investigation",
+      "evidence": 30,
+      "custody_records": 120,
+      "timeline_events": 30,
+      "temporal_associations": 29,
+      "recovery_drill": "DRILL-003",
+      "recovered_files": 30
+    }
+  ],
+  "evidence_hashes_verified": 100,
+  "historical_custody_chains_verified": 100,
+  "custody_records": 400,
+  "timeline_events": 100,
+  "temporal_associations": 97,
+  "original_forensic_records_preserved": 606,
+  "formal_recovery_drills": 3,
+  "recovered_files": 100,
+  "historical_recovery_success_rate": 100,
+  "incident_impact": {
+    "unavailable": 34,
+    "altered": 33,
+    "unchanged": 33
+  },
+  "average_recovery_point_age_seconds": 106.131079,
+  "average_nominal_rto_seconds": 702.483566,
+  "average_restore_and_verify_seconds": 0.8178369999999999,
+  "average_guest_recovery_seconds": 1.7606333333333335,
+  "rto_clock_uncertainty": true,
+  "source_report_sha256": {
+    "phase_14_system_acceptance.json": "677721b8ce10e48924c01fe7bb056b561a0e2e3f958eb7e760265add21187b66",
+    "phase_15_architecture_security_acceptance.json": "91f3f9a43456badf30f0349af4829fc94a89e8f1ef842f6e18808dd2ccb89672",
+    "phase_15_readme_acceptance.json": "851165a688c270a7fa009b427716854403134f7c8416909c7a8ba5495b50571d",
+    "synthetic_dataset_report.json": "b5235e7863d98aa8f9f7259021e646be2b18478db469cdb14617bc5b493c114c",
+    "formal_recovery_report.json": "b82134b43e9b47bd33b64b1c638c9dfdeee48cd224a55b75b8b7c5a0fbbed86d",
+    "recovery_acceptance_report.json": "d727629f580e43e3cef3c3d7ab98f778ba791f4044bd01ed41567b530ed1eec3",
+    "phase_14_final_integrity.json": "06978493342d9c0a3612ed2dad567f5f349f774124d90f5ae17c9795075a16e6",
+    "cleanroom_configuration.json": "685553ef667be6c85a3d8ff2e4ec28cd742fd3652410130a1acb4adca1609c41"
+  },
+  "checks_passed": 40,
+  "checks": [
+    "Source report loaded: phase_14_system_acceptance.json",
+    "Source report loaded: phase_15_architecture_security_acceptance.json",
+    "Source report loaded: phase_15_readme_acceptance.json",
+    "Source report loaded: synthetic_dataset_report.json",
+    "Source report loaded: formal_recovery_report.json",
+    "Source report loaded: recovery_acceptance_report.json",
+    "Source report loaded: phase_14_final_integrity.json",
+    "Source report loaded: cleanroom_configuration.json",
+    "Historical experimental results verified",
+    "Synthetic-only experiment scope verified",
+    "cases: baseline unchanged",
+    "evidence: baseline unchanged",
+    "custody_records: baseline unchanged",
+    "timeline_events: baseline unchanged",
+    "recovery_drills: baseline unchanged",
+    "All 606 original forensic records preserved",
+    "Read-only database connection closed",
+    "All 100 physical evidence hashes verified",
+    "Case 1: Synthetic Ransomware Incident (40 evidence items)",
+    "Case 2: Unauthorized Access Investigation (30 evidence items)",
+    "Case 3: Suspicious Data Access Investigation (30 evidence items)",
+    "All case report totals reconciled",
+    "Consolidated forensic summary prepared",
+    "Incident impact counts reconciled",
+    "Formal recovery experiment report prepared",
+    "Recovery timing averages independently recalculated",
+    "Recovery metrics documentation prepared",
+    "Clean-room methodology documented",
+    "Isolation and measurement limitations retained",
+    "All seven document destinations available",
+    "Created and verified: docs/case_reports/CASE_001_RANSOMWARE.md",
+    "Created and verified: docs/case_reports/CASE_002_UNAUTHORIZED_ACCESS.md",
+    "Created and verified: docs/case_reports/CASE_003_SUSPICIOUS_DATA_ACCESS.md",
+    "Created and verified: docs/case_reports/FORENSIC_SUMMARY.md",
+    "Created and verified: docs/recovery_reports/RECOVERY_EXPERIMENTS.md",
+    "Created and verified: docs/recovery_reports/RECOVERY_METRICS.md",
+    "Created and verified: docs/recovery_reports/CLEAN_ROOM_VALIDATION.md",
+    "Five architecture and security documents unchanged",
+    "Original README unchanged",
+    "All eight source reports unchanged"
+  ],
+  "application_source_modified": false,
+  "limitations": [
+    "Synthetic laboratory experiments only.",
+    "Recovery results are historical.",
+    "No new recovery experiments executed.",
+    "Custody verification retained from earlier acceptance.",
+    "Guest measurements were operator-transcribed.",
+    "Guest report was not independently hash-verified on host.",
+    "Nominal RTO includes cross-system clock uncertainty.",
+    "Public release requires sensitive-data review."
+  ]
+}

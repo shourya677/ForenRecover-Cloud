@@ -1,0 +1,122 @@
+{
+  "project": "ForenRecover",
+  "version": "1.0.0",
+  "step": "14.4",
+  "status": "PASSED",
+  "generated_at": "2026-12-29T17:57:02.229445+00:00",
+  "checks_passed": 34,
+  "checks": [
+    "phase_13_security_acceptance.json",
+    "phase_14_preflight.json",
+    "phase_14_api_acceptance.json",
+    "production_frontend_automated.json",
+    "recovery_acceptance_report.json",
+    "SQLite integrity",
+    "Foreign key integrity",
+    "cases: 3 unchanged records",
+    "evidence: 100 unchanged records",
+    "custody_records: 400 unchanged records",
+    "timeline_events: 100 unchanged records",
+    "recovery_drills: 3 unchanged records",
+    "Original administrator preserved",
+    "Original database connection explicitly closed",
+    "All 100 physical evidence hashes verified",
+    "All 100 physical evidence sizes verified",
+    "Temporary database backup completed",
+    "Both backup connections explicitly closed",
+    "All 100 cryptographic custody chains valid",
+    "All 400 custody records verified",
+    "Temporary database cleanup successful",
+    "DRILL-001: repository integrity",
+    "DRILL-001: original snapshot exists",
+    "DRILL-002: repository integrity",
+    "DRILL-002: original snapshot exists",
+    "DRILL-003: repository integrity",
+    "DRILL-003: original snapshot exists",
+    "DRILL-001: 40/40 recovered files",
+    "DRILL-002: 30/30 recovered files",
+    "DRILL-003: 30/30 recovered files",
+    "All three recovery measurements retained",
+    "100/100 historical recovered files verified",
+    "All 606 original forensic records unchanged",
+    "Final database connection explicitly closed"
+  ],
+  "database_counts": {
+    "cases": 3,
+    "evidence": 100,
+    "custody_records": 400,
+    "timeline_events": 100,
+    "recovery_drills": 3
+  },
+  "original_records_preserved": 606,
+  "evidence_hashes_verified": 100,
+  "custody_chains_verified": 100,
+  "custody_records_verified": 400,
+  "recovery_repositories_verified": 3,
+  "repository_results": [
+    {
+      "drill_id": "DRILL-001",
+      "snapshot_id": "c93c7d047a8a93c8b3023a9d6846d0a1bf4571bb0c7d1b98ad56ef0a04c4e8bd",
+      "repository_integrity": true
+    },
+    {
+      "drill_id": "DRILL-002",
+      "snapshot_id": "495e2fb0a78e407d639c1315856b0b133948cdff00123d3ede5d14dc9a28a425",
+      "repository_integrity": true
+    },
+    {
+      "drill_id": "DRILL-003",
+      "snapshot_id": "4161daf5afcb66914e6ad58389964874967413ac5e27cb3d9268243726fd9bb7",
+      "repository_integrity": true
+    }
+  ],
+  "recovery_results": [
+    {
+      "drill_id": "DRILL-001",
+      "files_expected": 40,
+      "files_verified": 40,
+      "recovery_point_age_seconds": 313.949643,
+      "nominal_rto_seconds": 705.78233,
+      "rto_clock_uncertainty": true
+    },
+    {
+      "drill_id": "DRILL-002",
+      "files_expected": 30,
+      "files_verified": 30,
+      "recovery_point_age_seconds": 2.111773,
+      "nominal_rto_seconds": 702.789447,
+      "rto_clock_uncertainty": true
+    },
+    {
+      "drill_id": "DRILL-003",
+      "files_expected": 30,
+      "files_verified": 30,
+      "recovery_point_age_seconds": 2.331821,
+      "nominal_rto_seconds": 698.878921,
+      "rto_clock_uncertainty": true
+    }
+  ],
+  "recovered_files_reported": 100,
+  "recovery_success_rate": 100.0,
+  "source_report_sha256": {
+    "phase_13_security_acceptance.json": "64ff06a2ad862c843f6c4316d11aab6d1d354e742074d8110907ff9f23acf7cd",
+    "phase_14_preflight.json": "c6105c3af55472a34b761c52bfd1940337edd7214a05c4b73b60192251f191ba",
+    "phase_14_api_acceptance.json": "884012e96fecb9b5cbb0fca9cbf1695fbd7cb82bbdc9e7d16b9707a083d815d4",
+    "production_frontend_automated.json": "d92a8bdac30cd78fa1b481e87c77eb0fc617f6185034feaf8ea829f479b38b11",
+    "recovery_acceptance_report.json": "d727629f580e43e3cef3c3d7ab98f778ba791f4044bd01ed41567b530ed1eec3"
+  },
+  "validation_runner_correction": {
+    "previous_error": "Windows SQLite temporary file lock",
+    "explicit_connection_cleanup": true,
+    "temporary_database_cleanup_verified": true,
+    "application_source_changes": false
+  },
+  "limitations": [
+    "All forensic and recovery data are synthetic.",
+    "Recovery repositories were checked again.",
+    "Clean-room restores were not repeated.",
+    "Historical guest measurements were operator-transcribed.",
+    "Nominal RTO contains cross-system clock uncertainty.",
+    "Custody hash chains do not prevent all privileged rewriting attacks."
+  ]
+}

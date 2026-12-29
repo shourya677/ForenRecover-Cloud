@@ -1,0 +1,58 @@
+
+# Local third-party executables
+.tools/
+
+# Local third-party executables
+.tools/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Runtime laboratory
+lab/synthetic_cases/
+lab/evidence_vault/
+lab/backup_repository/
+lab/clean_room/
+lab/database/
+
+# Local tools
+.tools/
+
+# Development
+.vscode/
+.idea/
+.safety-backups/
+*.tmp
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Disposable recovery workspace
+lab/recovery_workspace/

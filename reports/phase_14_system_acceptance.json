@@ -1,0 +1,219 @@
+{
+  "project": "ForenRecover",
+  "version": "1.0.0",
+  "phase": 14,
+  "title": "End-to-End System Validation",
+  "status": "PASSED",
+  "generated_at": "2026-12-29T18:11:31.914889+00:00",
+  "classification": "Research laboratory prototype",
+  "synthetic_only": true,
+  "validation": {
+    "backend_tests_passed": 572,
+    "frontend_tests_passed": 39,
+    "total_automated_tests_passed": 611,
+    "tests_failed": 0,
+    "lint_errors": 0,
+    "lint_warnings": 0,
+    "security_signoff_checks": 19,
+    "preflight_python_checks": 48,
+    "integrated_api_checks": 41,
+    "integrated_http_requests": 328,
+    "production_automated_checks": 36,
+    "production_browser_checks": 18,
+    "final_integrity_checks": 34,
+    "listed_successful_check_executions": 807,
+    "distinct_requirements_counted": false
+  },
+  "forensic_results": {
+    "cases": 3,
+    "evidence_items": 100,
+    "evidence_hashes_verified": 100,
+    "custody_chains_verified": 100,
+    "custody_records_verified": 400,
+    "timeline_events": 100,
+    "temporal_associations": 97,
+    "original_records_preserved": 606
+  },
+  "recovery_results": {
+    "formal_drills": 3,
+    "repositories_verified": 3,
+    "files_expected": 100,
+    "files_recovered": 100,
+    "success_rate": 100.0,
+    "average_recovery_point_age_seconds": 106.131079,
+    "average_nominal_rto_seconds": 702.483566,
+    "average_restore_and_verify_seconds": 0.8178369999999999,
+    "average_guest_recovery_seconds": 1.7606333333333335,
+    "rto_clock_uncertainty": true,
+    "drills": [
+      {
+        "drill_id": "DRILL-001",
+        "files_expected": 40,
+        "files_verified": 40,
+        "recovery_point_age_seconds": 313.949643,
+        "nominal_rto_seconds": 705.78233,
+        "rto_clock_uncertainty": true
+      },
+      {
+        "drill_id": "DRILL-002",
+        "files_expected": 30,
+        "files_verified": 30,
+        "recovery_point_age_seconds": 2.111773,
+        "nominal_rto_seconds": 702.789447,
+        "rto_clock_uncertainty": true
+      },
+      {
+        "drill_id": "DRILL-003",
+        "files_expected": 30,
+        "files_verified": 30,
+        "recovery_point_age_seconds": 2.331821,
+        "nominal_rto_seconds": 698.878921,
+        "rto_clock_uncertainty": true
+      }
+    ]
+  },
+  "frontend": {
+    "modules": 9,
+    "compiled_assets_verified": 15,
+    "production_build_verified": true,
+    "browser_acceptance": {
+      "status": "PASSED",
+      "source": "Operator-confirmed browser checklist",
+      "preview_port": 4174,
+      "checks_passed": 18,
+      "checks": [
+        "Login page renders correctly",
+        "Administrator login succeeds",
+        "Administrator username and role displayed",
+        "Dashboard displays original dataset counts",
+        "Dashboard charts render correctly",
+        "Case Management displays three original cases",
+        "Evidence Vault displays selected case evidence",
+        "Chain of Custody verification succeeds",
+        "Forensic Timeline displays events and associations",
+        "Recovery Center displays three successful drills",
+        "Recovery statistics show 100 percent success",
+        "Acceptance Reports page renders correctly",
+        "User Management displays original administrator",
+        "Security Audit displays audit records",
+        "Navigation between modules works",
+        "Hard refresh restores authenticated session",
+        "No unexpected browser console errors",
+        "Logout returns to login page"
+      ],
+      "independently_automated": false
+    }
+  },
+  "security": {
+    "roles": [
+      "ADMIN",
+      "ANALYST",
+      "VIEWER"
+    ],
+    "phase_13_acceptance": "PASSED",
+    "original_administrator_preserved": true,
+    "isolated_test_accounts_disabled": 3,
+    "unrevoked_isolated_sessions": 0
+  },
+  "live_services": {
+    "8001": {
+      "service": "Backend API",
+      "healthy": true
+    },
+    "5174": {
+      "service": "Development frontend",
+      "healthy": true
+    },
+    "4174": {
+      "service": "Production preview",
+      "healthy": true
+    }
+  },
+  "service_acceptance_policy": {
+    "backend_required": true,
+    "minimum_healthy_frontends": 1,
+    "simultaneous_frontends_required": false,
+    "production_acceptance_previously_verified": true
+  },
+  "source_report_sha256": {
+    "recovery_acceptance_report.json": "d727629f580e43e3cef3c3d7ab98f778ba791f4044bd01ed41567b530ed1eec3",
+    "rbac_acceptance_report.json": "1849b85310a082c681ecc3d18d79c6b99b2db3b3bafdbeb2f15b5b560261243f",
+    "security_audit_acceptance.json": "4d04ba51baa5773ba96215d20ea8bc7ee79379ef82fc9b44608bf421f3a1bb72",
+    "administrator_acceptance.json": "70cc2e885d4c276717c1dce4a6ee9b6150671fdb10b2826bda04cf40ec155a86",
+    "multi_role_rbac_acceptance.json": "4f29014fba1a5d9c9d0be9cae4a369f24d56d2b4d68b80a739e7b3ad8b350cc8",
+    "phase_13_security_acceptance.json": "64ff06a2ad862c843f6c4316d11aab6d1d354e742074d8110907ff9f23acf7cd",
+    "phase_14_preflight.json": "c6105c3af55472a34b761c52bfd1940337edd7214a05c4b73b60192251f191ba",
+    "phase_14_api_acceptance.json": "884012e96fecb9b5cbb0fca9cbf1695fbd7cb82bbdc9e7d16b9707a083d815d4",
+    "production_frontend_automated.json": "d92a8bdac30cd78fa1b481e87c77eb0fc617f6185034feaf8ea829f479b38b11",
+    "phase_14_final_integrity.json": "06978493342d9c0a3612ed2dad567f5f349f774124d90f5ae17c9795075a16e6"
+  },
+  "formal_recovery_report_sha256": "b82134b43e9b47bd33b64b1c638c9dfdeee48cd224a55b75b8b7c5a0fbbed86d",
+  "final_signoff_checks_passed": 48,
+  "final_signoff_checks": [
+    "recovery_acceptance_report.json",
+    "rbac_acceptance_report.json",
+    "security_audit_acceptance.json",
+    "administrator_acceptance.json",
+    "multi_role_rbac_acceptance.json",
+    "phase_13_security_acceptance.json",
+    "phase_14_preflight.json",
+    "phase_14_api_acceptance.json",
+    "production_frontend_automated.json",
+    "phase_14_final_integrity.json",
+    "572 backend tests passed",
+    "39 frontend tests passed",
+    "611 total automated tests passed",
+    "Zero test failures",
+    "Zero lint errors and warnings",
+    "Production build successful",
+    "41 integrated API acceptance checks",
+    "328 HTTP requests with expected responses",
+    "All three forensic workflows verified",
+    "Validation session logged out",
+    "36 production automated checks",
+    "All 15 compiled asset fingerprints unchanged",
+    "18 operator-confirmed browser checks recorded",
+    "34 final integrity checks",
+    "100 physical evidence hashes verified",
+    "100 custody chains and 400 records verified",
+    "Three recovery repositories verified",
+    "Corrected temporary database cleanup verified",
+    "SQLite integrity verified",
+    "Foreign key integrity verified",
+    "cases: original baseline unchanged",
+    "evidence: original baseline unchanged",
+    "custody_records: original baseline unchanged",
+    "timeline_events: original baseline unchanged",
+    "recovery_drills: original baseline unchanged",
+    "Original administrator preserved",
+    "All 606 original forensic records preserved",
+    "Database connection explicitly closed",
+    "Backend API: port 8001 healthy",
+    "Development frontend: port 5174 healthy",
+    "Production preview: port 4174 healthy",
+    "Required backend and frontend connectivity verified",
+    "Interrupted verification directory removed",
+    "DRILL-001: 40/40 historical recovered files",
+    "DRILL-002: 30/30 historical recovered files",
+    "DRILL-003: 30/30 historical recovered files",
+    "Three historical recovery experiments verified",
+    "100 percent historical recovery success"
+  ],
+  "limitations": [
+    "Research prototype, not production certification.",
+    "All forensic and recovery datasets are synthetic.",
+    "Browser acceptance is operator-confirmed.",
+    "Automated check counts may overlap.",
+    "Regression results are retained from earlier tests.",
+    "Recovery measurements were operator-transcribed.",
+    "Guest recovery report was not independently imported and hash-verified on the host.",
+    "Nominal RTO includes cross-system clock uncertainty.",
+    "Recovery point age is not an independently specified RPO target.",
+    "Custody hash chains do not prevent every privileged rewriting attack.",
+    "Authorization is application-wide rather than case-specific.",
+    "Production deployment requires HTTPS and additional hardening.",
+    "Vite preview is a local validation environment.",
+    "Final repository checks did not repeat clean-room restore experiments.",
+    "Live health checks establish availability at the time of verification."
+  ]
+}

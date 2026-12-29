@@ -1,0 +1,28 @@
+.admin-nav-label {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.audit-details {
+  max-width: 360px;
+  max-height: 240px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.module-page table select {
+  min-width: 115px;
+}
+
+.module-page table details summary {
+  cursor: pointer;
+}
+
+.module-page table button:disabled,
+.module-page table select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
