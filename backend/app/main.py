@@ -28,6 +28,8 @@ from backend.app.services.forensic_service import (
 
 from forensics.timeline.engine import TimelineEngine
 
+from backend.app.core.deployment_config import load_settings
+
 
 logger = logging.getLogger("forenrecover")
 
@@ -65,6 +67,15 @@ def create_app(
             vault=resolved_vault,
         )
 
+        if deployment.cloud_demo and database_path is None and evidence_vault is None:
+            from backend.app.core.demo_initialization import initialize_demo
+            initialize_demo(
+                service,
+                deployment.runtime_root,
+                deployment.demo_username,
+                deployment.demo_password,
+            )
+
         application.state.database = database
         application.state.auth_service = AuthService(database)
         application.state.audit_service = AuditService(database)
@@ -86,7 +97,22 @@ def create_app(
                 "ForenRecover backend stopped"
             )
 
+    deployment = load_settings()
+
     application = FastAPI(
+        docs_url=(
+            '/docs' if deployment.api_documentation_enabled
+            else None
+        ),
+        redoc_url=(
+            '/redoc' if deployment.api_documentation_enabled
+            else None
+        ),
+        openapi_url=(
+            '/openapi.json'
+            if deployment.api_documentation_enabled
+            else None
+        ),
         title=APP_NAME,
         version=APP_VERSION,
         description=(
@@ -151,27 +177,50 @@ def create_app(
             exc_info=exception,
         )
 
+        from backend.app.core.security import (
+            SECURITY_HEADERS,
+        )
+
+        headers = (
+            {
+                name.decode("ascii"): value.decode("ascii")
+                for name, value in SECURITY_HEADERS.items()
+            }
+            if deployment.cloud_demo
+            else None
+        )
+
         return JSONResponse(
             status_code=500,
             content={
                 "detail": "Internal server error"
             },
+            headers=headers,
         )
 
-    @application.get("/", tags=["System"])
-    def root():
+    if not deployment.cloud_demo:
+        @application.get("/", tags=["System"])
+        def root():
 
-        return {
-            "name": APP_NAME,
-            "version": APP_VERSION,
-            "description": (
-                "Digital Forensics and "
-                "Ransomware Recovery Platform"
-            ),
-            "environment": "research-laboratory",
-            "documentation": "/docs",
-            "health": "/api/health",
-        }
+            return {
+                "name": APP_NAME,
+                "version": APP_VERSION,
+                "description": (
+                    "Digital Forensics and "
+                    "Ransomware Recovery Platform"
+                ),
+                "environment": (
+                    "cloud-demo"
+                    if deployment.cloud_demo
+                    else "research-laboratory"
+                ),
+                "documentation": (
+                    "/docs"
+                    if deployment.api_documentation_enabled
+                    else None
+                ),
+                "health": "/api/health",
+            }
 
     @application.get(
         "/api/health",
@@ -244,6 +293,15 @@ def create_app(
     application.add_middleware(
         RequestSizeLimitMiddleware,
     )
+    if deployment.cloud_demo:
+        from backend.app.core.security import (
+            CloudReadOnlyMiddleware,
+        )
+
+        application.add_middleware(
+            CloudReadOnlyMiddleware,
+        )
+
     application.add_middleware(
         TrustedHostMiddleware,
         allowed_hosts=ALLOWED_HOSTS,
@@ -264,6 +322,14 @@ def create_app(
     from backend.app.api.users import router as users_router
 
     application.include_router(users_router)
+
+
+    if deployment.cloud_demo:
+        from backend.app.core.cloud_frontend import (
+            install_cloud_frontend,
+        )
+
+        install_cloud_frontend(application)
 
     return application
 

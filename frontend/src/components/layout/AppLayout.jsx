@@ -1,3 +1,4 @@
+import { ENVIRONMENT_LABEL } from '../../deployment.js'
 import {
   ShieldCheck,
   Users,
@@ -151,7 +152,7 @@ export default function AppLayout({
                   : 'Backend unavailable'}
             </div>
 
-            <small>Local research laboratory</small>
+            <small>{ENVIRONMENT_LABEL}</small>
             <small>ForenRecover v1.0.0</small>
           </div>
         </div>

@@ -36,6 +36,8 @@ from backend.app.services.auth_service import (
     Identity,
 )
 
+from backend.app.core.deployment_config import load_settings
+
 
 router = APIRouter(
     prefix="/api/auth",
@@ -49,7 +51,7 @@ COOKIE_MAX_AGE = int(
 )
 
 # Local HTTP research environment only.
-COOKIE_SECURE = False
+COOKIE_SECURE = load_settings().cookie_secure
 
 
 def identity_response(identity: Identity):

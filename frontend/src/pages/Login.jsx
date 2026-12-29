@@ -1,3 +1,4 @@
+import { ENVIRONMENT_LABEL } from '../deployment.js'
 import { useState } from 'react'
 
 import {
@@ -173,7 +174,7 @@ export default function Login() {
       </section>
 
       <footer className="auth-footer">
-        ForenRecover v1.0.0 · Local research laboratory
+        ForenRecover v1.0.0 · {ENVIRONMENT_LABEL}
       </footer>
     </main>
   )

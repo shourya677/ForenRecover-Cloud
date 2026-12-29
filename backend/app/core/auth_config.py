@@ -1,4 +1,6 @@
-﻿from datetime import timedelta
+from datetime import timedelta
+
+from backend.app.core.deployment_config import load_settings
 
 
 ROLES = frozenset({
@@ -32,11 +34,4 @@ MAX_IP_FAILURES = 20
 SESSION_COOKIE_NAME = "forenrecover_session"
 CSRF_HEADER_NAME = "X-CSRF-Token"
 
-TRUSTED_ORIGINS = frozenset({
-    "http://127.0.0.1:5174",
-    "http://localhost:5174",
-    "http://127.0.0.1:4174",
-    "http://localhost:4174",
-    "http://127.0.0.1:8001",
-    "http://localhost:8001",
-})
+TRUSTED_ORIGINS = load_settings().trusted_origins

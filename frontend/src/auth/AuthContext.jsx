@@ -1,3 +1,4 @@
+import { IS_CLOUD_DEMO } from '../deployment.js'
 import {
   useCallback,
   useEffect,
@@ -195,7 +196,7 @@ export function AuthProvider({ children }) {
     setError('')
 
     try {
-      if (allSessions) {
+      if (allSessions && !IS_CLOUD_DEMO) {
         await api.logoutAll()
       } else {
         await api.logout()

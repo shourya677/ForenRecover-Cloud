@@ -1,4 +1,5 @@
-﻿import { useCallback, useState } from 'react'
+import { IS_CLOUD_DEMO } from '../deployment'
+import { useCallback, useState } from 'react'
 import {
   HardDrive,
   ShieldCheck,
@@ -213,6 +214,12 @@ function DrillDetails({ drillId, refreshKey }) {
 }
 
 export default function RecoveryCenter({ refreshKey }) {
+
+  const historical = useApiData(
+    api.acceptanceReport,
+    refreshKey,
+  )
+
   const statistics = useApiData(
     api.recoveryStatistics,
     refreshKey,
@@ -248,7 +255,9 @@ export default function RecoveryCenter({ refreshKey }) {
           <span className="eyebrow">Recovery assurance</span>
           <h2>Recovery Center</h2>
           <p className="muted">
-            Recorded isolated recovery experiments
+            {IS_CLOUD_DEMO
+              ? 'Historical laboratory recovery results'
+              : 'Recorded isolated recovery experiments'}
           </p>
         </div>
 
@@ -256,6 +265,68 @@ export default function RecoveryCenter({ refreshKey }) {
           Read-only reporting
         </span>
       </div>
+
+
+      {IS_CLOUD_DEMO && (
+        <section className="panel">
+          <div className="panel-heading">
+            <h3>Historical laboratory recovery results</h3>
+            <p>
+              Previously completed synthetic recovery experiments.
+              These operations were not executed on the cloud server.
+            </p>
+          </div>
+
+          {historical.loading && (
+            <p role="status">Loading historical results...</p>
+          )}
+
+          {historical.error && (
+            <div className="error-panel" role="alert">
+              {historical.error}
+              <button
+                className="secondary-button"
+                onClick={historical.reload}
+              >
+                Retry
+              </button>
+            </div>
+          )}
+
+          {historical.data && (
+            <div className="module-stats">
+              <Metric
+                label="Historical verified recovery drills"
+                value={historical.data.recovery_drills_verified}
+              />
+              <Metric
+                label="Historical recovered files verified"
+                value={historical.data.recovery_files_verified}
+              />
+              <Metric
+                label="Historical recovery success rate"
+                value={percentage(
+                  historical.data.recovery_success_rate,
+                )}
+              />
+            </div>
+          )}
+
+          <div className="measurement-notice">
+            These are recorded laboratory results, not live
+            cloud recovery measurements. See Acceptance Reports
+            for validation details and research limitations.
+          </div>
+        </section>
+      )}
+
+      {IS_CLOUD_DEMO && (
+        <div className="measurement-notice">
+          The current cloud runtime has no executed recovery
+          drills. The statistics below describe the current
+          runtime only.
+        </div>
+      )}
 
       {statistics.loading && (
         <p role="status">Loading recovery statistics...</p>
@@ -449,7 +520,11 @@ export default function RecoveryCenter({ refreshKey }) {
 
                 {!filtered.length && (
                   <tr>
-                    <td colSpan={6}>No matching drills.</td>
+                    <td colSpan={6}>
+                      {IS_CLOUD_DEMO
+                        ? 'No recovery drills executed in the cloud runtime.'
+                        : 'No matching drills.'}
+                    </td>
                   </tr>
                 )}
               </tbody>

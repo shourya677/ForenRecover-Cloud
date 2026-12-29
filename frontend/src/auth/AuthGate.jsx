@@ -1,3 +1,4 @@
+import { IS_CLOUD_DEMO } from '../deployment.js'
 import {
   LoaderCircle,
   AlertCircle,
@@ -88,7 +89,8 @@ export default function AuthGate() {
           Logout
         </button>
 
-        <button
+        {!IS_CLOUD_DEMO && (
+<button
           className="secondary-button"
           disabled={busy}
           onClick={() => {
@@ -103,6 +105,7 @@ export default function AuthGate() {
         >
           Logout all sessions
         </button>
+)}
 
         {error && (
           <div className="auth-error" role="alert">
